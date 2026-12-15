@@ -1,0 +1,57 @@
+export const DEMO_ALERTS = [
+  {
+    id: 'demo-1',
+    message_id: 'DM94K2',
+    category: 'Medical',
+    message: '[SIMULATED] Medical assistance needed at Sector B',
+    timestamp: Math.floor(Date.now() / 1000) - 180,
+    direction: 'received',
+    transmission_status: 'decoded',
+    authentication_status: 'verified',
+    created_at: new Date(Date.now() - 180000).toISOString(),
+    isDemo: true,
+  },
+  {
+    id: 'demo-2',
+    message_id: 'DM71P8',
+    category: 'Fire',
+    message: '[SIMULATED] Smoke detected in stairwell 2, evacuate',
+    timestamp: Math.floor(Date.now() / 1000) - 420,
+    direction: 'sent',
+    transmission_status: 'transmitted',
+    authentication_status: 'verified',
+    created_at: new Date(Date.now() - 420000).toISOString(),
+    isDemo: true,
+  },
+  {
+    id: 'demo-3',
+    message_id: 'DM33X1',
+    category: 'Security',
+    message: '[SIMULATED] Tampered frame test',
+    timestamp: Math.floor(Date.now() / 1000) - 900,
+    direction: 'received',
+    transmission_status: 'rejected',
+    authentication_status: 'invalid_hmac',
+    created_at: new Date(Date.now() - 900000).toISOString(),
+    isDemo: true,
+  },
+];
+
+export const DEMO_SECURITY_EVENTS = [
+  {
+    id: 'demo-sec-1',
+    message_id: 'DM94K2',
+    event_type: 'AUTH_SUCCESS',
+    description: '[SIMULATED] HMAC-SHA256 verified, timestamp fresh, unique ID',
+    validation_status: 'valid',
+    created_at: new Date(Date.now() - 180000).toISOString(),
+  },
+  {
+    id: 'demo-sec-2',
+    message_id: 'DM33X1',
+    event_type: 'AUTH_INVALID_HMAC',
+    description: '[SIMULATED] HMAC-SHA256 tag mismatch — possible tampering',
+    validation_status: 'rejected',
+    created_at: new Date(Date.now() - 900000).toISOString(),
+  },
+];
